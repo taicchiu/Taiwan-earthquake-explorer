@@ -1,8 +1,10 @@
 
 # Taiwan Earthquake Event Explorer (2020~2022/01)
 
-一個以 R Shiny 打造的互動式地震資料探索工具，視覺化 2020 年至 2022 年 1 月間台灣地區的地震事件，讓使用者能依深度、規模與時間篩選事件，並透過地圖與統計圖表觀察分布特徵。
+一個以 R Shiny 打造的互動式地震資料探索工具，視覺化 2020 年至 2026 年間台灣地區的地震事件，讓使用者能依深度、規模與時間篩選事件，並透過互動式地圖與統計圖表觀察分布特徵。
 
+- **Live App (Posit Connect Cloud):** https://01a2302f-b4f9-d26b-89ed-7430e2baa09d.share.connect.posit.cloud/
+- 
 ## 功能特色
 
 ### Spatial Distribution
