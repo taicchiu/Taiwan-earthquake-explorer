@@ -3,7 +3,9 @@
 
 一個以 R Shiny 打造的地震資料探索介面，視覺化 2010 年至 2026 年間台灣地區的地震事件，讓使用者能依深度、規模與時間篩選事件，並得知其 Strike, Dip, Slip 以及震源機制 (Focal Mechanism)，透過互動式地圖與統計圖表觀察時空分布特徵。
 
-- **Live App:** https://01a2302f-b4f9-d26b-89ed-7430e2baa09d.share.connect.posit.cloud/
+**App Link:**<br>
+https://taicchiu-taiwan-earthquake-explorer.share.connect.posit.cloud
+
 ## 功能特色
 
 ### Spatial Distribution
@@ -19,10 +21,11 @@
 ### 名詞解釋
 <img width="697" height="410" alt="圖片" src="https://github.com/user-attachments/assets/632dfa2b-072b-4460-8b65-45d4a3768a91" />
 
-**圖解 Strike（走向）、Dip（傾角）、Slip（滑移角）之間的關係**
+**圖解 Strike, Dip, Slip之間的關係**
 - 走向 (Strike)： 斷層面與水平面之交線，其與正北之交角為走向，以順時針方向為正
 - 傾角 (Dip)： 斷層面與水平面的夾角，表示斷層面傾斜的程度
-- 滑移角 (Slip or Rake)： 上盤在斷層面上的滑移方向與走向間的夾角，以逆時針方向為正
+- 滑移角 (Slip or Rake)： 上盤在斷層面上的滑移方向與走向間的夾角，以逆時針方向為正<br>
+
 
 <img width="749" height="628" alt="圖片" src="https://github.com/user-attachments/assets/68b53284-8a47-463b-957a-4461ed4df116" />
 
