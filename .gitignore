@@ -4,3 +4,6 @@
 .httr-oauth
 .DS_Store
 .quarto
+.posit/publish/Taiwan-earthquake-explorer-OI3G.toml
+.posit/publish/deployments/deployment-UGVH.toml
+.vscode/launch.json
